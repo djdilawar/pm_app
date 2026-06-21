@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(cp \"/Users/djdilawar/Downloads/pm-backend.js\" \"/Users/djdilawar/PM App/server.js\")",
+      "Bash(npm create *)",
+      "Bash(npx create-vite@5 client --template react)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npx vite *)",
+      "Bash(timeout 4 node server.js)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:4000/health)",
+      "Bash(kill %1)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
